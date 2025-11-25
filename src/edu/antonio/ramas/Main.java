@@ -11,9 +11,11 @@ public class Main {
         while (bolas.size() < 5) {
             bolas.add(r.nextInt(49) + 1);
         }
+        System.out.println("¡Suerte en el sorteo, DAM!");
         System.out.println("Números principales: " + bolas);
         int complementario = r.nextInt(49) + 1;
-        System.out.println("Este es el número Complementario: " + complementario);
+        System.out.println("Número Complementario: " + complementario);
+
         int suma = bolas.stream().mapToInt(Integer::intValue).sum();
         System.out.println("Suma de principales: " + suma);
     }
